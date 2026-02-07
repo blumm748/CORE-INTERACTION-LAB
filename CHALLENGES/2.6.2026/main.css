@@ -1,0 +1,121 @@
+
+     .background {
+        position: fixed;
+        right: 0;
+        bottom: 0;
+        min-width: 100%;
+        min-height: 100%;
+        z-index: -1;
+        object-fit: cover;
+        filter: saturate(20%)blur(0.1rem);
+     }
+
+
+    .content{
+        position: relative;
+        z-index: 1;
+    }
+   
+   
+   .card {
+        background-color: rgba(255, 255, 255, 0.7); 
+        border: 1px solid rgba(255, 255, 255, 0.7);
+        border-radius: 1rem;
+        box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+            inset: 0 4px 20px rgba(255,255,255,0.3);
+        padding: 3em;
+        align-content: center;
+    }
+
+
+    .card__title {
+        font-family: Arial, Helvetica, sans-serif;
+        color: rgb(0, 0, 0);
+    }
+    .card__excerpt {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 1em;
+        color: rgb(0, 0, 0);
+        line-height: 1.5em;
+        padding-bottom: 1rem;
+    }
+    .card__image {
+        width: 100%;
+        object-fit: cover;
+        border-radius: 1rem;
+    }
+
+    figcaption {
+        padding: 5px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 0.9em;
+        text-align: center;
+    }
+    .card__more {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: rgba(255, 255, 255, 0.7); 
+        margin: 2vh;
+        margin-left: 6rem;
+        margin-right: 6rem;
+        margin-top: 1.5rem;
+        height: 8vh;
+        border: 1px solid rgba(255, 255, 255, 0.9);
+        border-radius: 1rem;
+        font-family: Arial, Helvetica, sans-serif;
+        text-decoration: none;
+        color:black;
+
+    }
+    .card__more:hover {
+        background-color: rgba(0, 0, 0, 0.7); 
+        animation-delay: 0.5s;
+        color:rgb(255, 255, 255);
+    }
+    .card__more:active {
+
+    }
+
+    @media screen and (min-width: 1024px) {
+      .card {
+        flex: 3;
+        flex-wrap: wrap;
+        width: 30vw;
+      }
+
+      .card__title {
+
+      }
+
+      .card__excerpt {
+
+      }
+
+      .card__image {
+
+      }
+
+      .card__more {
+
+      }
+
+      .card__more:hover {
+
+      }
+
+      .card__more:active {
+
+      }
+    }
+
+    /* You can leave everything below as is — we'll explain flexbox in a later lecture! */
+
+    .cards {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      padding: 8vw;
+    }
+
+
